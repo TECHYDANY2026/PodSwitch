@@ -15,3 +15,7 @@ Run locally: pip install -r requirements.txt && python podswitch/app.py
 2. AI tools: `supabase functions deploy ai --no-verify-jwt` and `supabase secrets set ANTHROPIC_API_KEY=...` (see supabase/functions/ai).
 3. Sign-in: Email + GitHub. Redirect URL to allow: http://127.0.0.1:54321/callback
 Only the publishable key is in the app (podswitch/cloud.py). Never put the secret key in the app or GitHub.
+
+THE DOWNLOADER FILE FOR WINDOWS AND LINUC WILL BE IN THE ACTIONS TAB
+DOWNLOAD AND USE THE SETUP FILES 
+
