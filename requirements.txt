@@ -1,0 +1,5 @@
+PySide6-Essentials
+Pillow
+PyMuPDF
+requests
+pywin32; sys_platform == "win32"
